@@ -19,3 +19,4 @@ payload:
   - DOMAIN-SUFFIX,jiunuow.com
   - DOMAIN,cdn-apple.com
   - DOMAIN-WILDCARD,*.cdn-apple.com.*
+  - DOMAIN-SUFFIX,takuad.com
